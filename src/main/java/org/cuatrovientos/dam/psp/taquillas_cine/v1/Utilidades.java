@@ -6,7 +6,7 @@ public class Utilidades {
 	private static Random rnd = new Random();
 
 	public static int numeroAleatorio(int min, int max) {
-		return rnd.nextInt(max - min + 1);
+		return rnd.nextInt(max - min + 1) + min;
 	}
 
 	public static void esperar(int segundosSimulados) {
